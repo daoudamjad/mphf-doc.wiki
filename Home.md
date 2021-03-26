@@ -1,0 +1,1 @@
+[Minimal Perfect Hashing](http://iswsa.acm.org/mphf/)
